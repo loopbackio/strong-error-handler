@@ -1,3 +1,31 @@
+2026-12-10, Version 6.0.5
+=========================
+
+ * chore: update dependency node to v26.15.0 (renovate[bot])
+
+ * chore: update github/codeql-action action to v4.39.6 (renovate[bot])
+
+ * chore: update dependency accepts to ^1.3.9 (renovate[bot])
+
+ * chore: update step-security/harden-runner action to v2.24.0 (renovate[bot])
+
+ * chore: update actions/setup-node action to v7.2.0 (renovate[bot])
+
+ * chore: update commitlint monorepo to ^21.3.0 (renovate[bot])
+
+ * chore: update dependency node to v26.14.0 (renovate[bot])
+
+ * chore: lock file maintenance (renovate[bot])
+
+ * chore: update dependency lockfile-lint to ^5.1.1 (renovate[bot])
+
+ * chore: update github/codeql-action action to v4.39.5 (renovate[bot])
+
+ * chore: update ossf/scorecard-action action to v2.6.0 (renovate[bot])
+
+ * chore: update step-security/harden-runner action to v2.23.0 (renovate[bot])
+
+
 2026-11-12, Version 6.0.4
 =========================
 
